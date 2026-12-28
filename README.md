@@ -1,3 +1,13 @@
+> [!WARNING]
+> ## This project is no longer maintained
+> fast.bi was archived in December 2026. There will be no further development, bug fixes or security updates.
+>
+> **Do not use it for new deployments.** The platform bundles third-party services whose versions are out of date and contain known, unpatched security vulnerabilities.
+>
+> **If you are running fast.bi today:** plan a migration, or fork the code and take over patching and upgrading the bundled services yourself. Until then, do not expose it to the public internet.
+>
+> The code remains available under its existing licence, and you are welcome to fork it. Thank you to everyone who used and contributed to fast.bi.
+
 # DBT API Server Core
 
 A high-performance dbt-core API server image that runs dedicated, pre-warmed servers per dbt project for executing dbt workloads. Optimized for Fast.BI and used with Airflow's DbtApiOperator.
